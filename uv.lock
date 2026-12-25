@@ -1149,14 +1149,14 @@ wheels = [
 
 [[package]]
 name = "sphinx-argparse-cli"
-version = "1.24.1"
+version = "1.24.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "sphinx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ec/83/5502c61d82db593198adcb3a376505b767f0f464ebf2db50253cf3c7f319/sphinx_argparse_cli-1.24.1.tar.gz", hash = "sha256:9adc72739eb3b099f5de94d8f60af031aaef8355f57398d33ff3e6ea848abd00", size = 17808, upload-time = "2026-10-27T07:02:09.017Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/98/b8/95c66a892f19983a1c01431f950a19cc9e9716b6d8be4362392ba9355bf2/sphinx_argparse_cli-1.24.6.tar.gz", hash = "sha256:4d5b4eccd881390a8ab59f0253e7634c7f2574c4dbdde5ecef5f62e115ee0af2", size = 19441, upload-time = "2026-12-15T00:20:07.264Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/51/c6/16119ac3a8b54b3e92ad668bc6e787cbc79353e7f177f247d4e3f74b3de2/sphinx_argparse_cli-1.24.1-py3-none-any.whl", hash = "sha256:6bc2e83f4ecf7c110a91a526ca239465fef6d457c0665d89d5e0a7dc3eb71c73", size = 12299, upload-time = "2026-10-27T07:02:07.884Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/f2/a6f724b2d81a64d7cf75fec6df6eae1a7f402d1c6a6c32de1ceaecdc9838/sphinx_argparse_cli-1.24.6-py3-none-any.whl", hash = "sha256:1944cddab809978e84759b30e0eeeefbb04c06f2a91b6e588b33375256bec3a6", size = 65788, upload-time = "2026-12-15T00:20:05.857Z" },
 ]
 
 [[package]]
